@@ -20,9 +20,9 @@ implementation and unresolved reproduction questions.
 
 ## Project status
 
-Planning stage. Simulation software and experiment results are not yet available.
-The proposed implementation uses Python for an independent simulator and
-analysis, with the authors' R/C implementation as a separately managed reference.
+The [Results v1 findings report](release/results-v1-findings/FINDINGS.md) is available.
+It summarizes synthetic single-skill studies of Elo and Glicko. Validation of
+the executable package is pending.
 
 Experiments use synthetic data. Accurate ability estimates do not by themselves
 establish improved learning, retention or real-world assessment validity.

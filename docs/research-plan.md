@@ -1,5 +1,7 @@
 # Simulation reproduction and adaptive learning research plan
 
+**Status update, 28 November 2026.** The text below preserves the original proposal of 11 October 2026. The lab has since published its [findings on adaptive practice](../release/results-v1-findings/FINDINGS.md) and an [Elo and Glicko worked example](../release/elo-glicko-worked-example/README.md). Validation of the executable package is pending.
+
 Reproduce the measurement results in _Keeping Elo alive_, then investigate
 rating systems and item selection under realistic synthetic learning conditions.
 The output is a reproducible research package describing where each method

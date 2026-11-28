@@ -1,5 +1,13 @@
 # Research sources and provenance
 
+**Verification update, 28 November 2026.** After the 11 October planning review,
+the lab retrieved and checked all 22 OSF reference data files and verified that
+two public copies of the Data S1 supplement matched byte for byte. The records
+still leave open how the original lag plot was generated and how the warm-start
+simulation was initialized. Missing reference uncertainty also limits the
+numerical comparison. The original planning text follows.
+[Reproduction evidence](../release/results-v1-findings/EVIDENCE.md#paper-and-source-compatibility)
+
 Sources inspected for plan revision 0.2 on 11 October 2026. This register pins
 what was available for planning; stage 1 will add file hashes and the exact
 figure-to-condition crosswalk used for execution.

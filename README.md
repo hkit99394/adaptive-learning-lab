@@ -1,8 +1,11 @@
 # Adaptive Learning Lab
 
 Reproducible simulations of rating systems and item selection for adaptive
-learning. The first study reproduces _Keeping Elo alive_ and compares standard
-Elo, parallel Elo and Urnings. Further experiments investigate sparse data,
+learning. The first study compared standard Elo, parallel Elo and Urnings. It
+found qualitative agreement with _Keeping Elo alive_. In the adaptive setting
+where both learner and item ratings were updated, the ratings continued to
+spread over the observed run. Numerical equivalence to the paper remains
+inconclusive. Further experiments investigate sparse data,
 changing abilities, item exposure and departures from model assumptions.
 
 ## Research scope
@@ -21,8 +24,10 @@ implementation and unresolved reproduction questions.
 ## Project status
 
 The [Results v1 findings report](release/results-v1-findings/FINDINGS.md) is available.
-It summarizes synthetic single-skill studies of Elo and Glicko. Validation of
-the executable package is pending.
+It summarizes synthetic single-skill studies of Elo and Glicko. The
+[Elo and Glicko worked example](release/elo-glicko-worked-example/README.md)
+shows how three rating methods update after each of 40 scripted answers.
+Validation of the executable package is pending.
 
 Experiments use synthetic data. Accurate ability estimates do not by themselves
 establish improved learning, retention or real-world assessment validity.
